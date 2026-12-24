@@ -1,0 +1,230 @@
+---
+pid: 47088
+cwd: "D:\\Work\\Conkord\\AnyPoint Apps"
+command: "$env:JAVA_HOME = 'C:\\Program Files\\Eclipse Adoptium\\jdk-11.0.33.10001-hotspot'\n$env:MULE_HOME = 'C:\\MuleSoft\\mule-enterprise-standalone-4.4.0-20240821'\n$env:PATH = \"$env:JAVA_HOME\\bin;$env:PATH\"\nSet-Location $env:MULE_HOME\n& .\\bin\\mule.bat"
+title: "Start Mule EE standalone for dry-run"
+status: failed   
+started_at: 2026-12-23T23:38:07.901Z
+running_for_ms: 42206    
+---
+MULE_HOME is set to C:\MuleSoft\mule-enterprise-standalone-4.4.0-20240821
+MULE_BASE is set to C:\MuleSoft\mule-enterprise-standalone-4.4.0-20240821
+Running in console/foreground mode by default, use Ctrl-C to exit...
+--> Wrapper Started as Console
+Java Service Wrapper Standard Edition 64-bit 3.5.51
+  Copyright (C) 1999-2022 Tanuki Software, Ltd. All Rights Reserved.
+    http://wrapper.tanukisoftware.com
+  Licensed to MuleSoft Inc. for Mule Runtime Enterprise Edition
+
+Launching a JVM...
+NOTE: Picked up JDK_JAVA_OPTIONS: --add-opens java.base/sun.net.www.protocol.file=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.desktop/java.beans=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED
+Starting the Mule Container...
+WrapperManager: Initializing...
+
+Valid license key --> Evaluation = true, Expiration Date = Fri Jan 22 00:00:00 EST 2027, Contact Name = MuleSoft Support, Contact Email Address = support@mulesoft.com, Contact Telephone = support@mulesoft.com, Contact Company = MuleSoft, Contact Country = US, Entitlements = 
+
+
+**********************************************************************
+*                                                                    *
+*                         (((((((((((((((((((                        *
+*                     (((((                 ((((#                    *
+*                  &(((                        *(((                  *
+*                &(((                             (((                *
+*               (((     (((%               (((#     (((              *
+*              ((     (((((((             (((((((    (((             *
+*             ((     (((((((((           (((((((((     ((            *
+*            ((    #(((((((((((        #(((((((((((    (((           *
+*           #((    ((((((((((((((     ((((((((((((((    ((           *
+*           ((    ((((((  /(((((((   (((((((  /((((((    ((          *
+*           ((    ((((((    (((((((&(((((((    ((((((    ((          *
+*           ((    (((((      ((((((((((((*     ((((((    ((          *
+*           ((    ((((((      *(((((((((       ((((((    ((          *
+*           ((    ((((((        (((((((        ((((((   (((          *
+*            ((    ((((((                     ((((((    ((           *
+*            ((#    ((((((#                 (((((((    ((            *
+*             ((#    ((((((((             ((((((((    (((            *
+*              (((    (((((((              (((((     ((.             *
+*                ((      (((               (((     #((               *
+*                 /((                            (((                 *
+*                    (((                      &(((                   *
+*                      *((((&             &((((                      *
+*                           ((((((((((((((/                          *
+*                                                                    *
+*    ___  ___      _        ______            _   _                  *
+*    |  \/  |     | |       | ___ \          | | (_)                 *
+*    | .  . |_   _| | ___   | |_/ /   _ _ __ | |_ _ _ __ ___   ___   *
+*    | |\/| | | | | |/ _ \  |    / | | | '_ \| __| | '_ ` _ \ / _ \  *
+*    | |  | | |_| | |  __/  | |\ \ |_| | | | | |_| | | | | | |  __/  *
+*    \_|  |_/\__,_|_|\___|  \_| \_\__,_|_| |_|\__|_|_| |_| |_|\___|  *
+*                                                                    *
+*                                                                    *
+* Mule Runtime and Integration Platform                              *
+* Version: 4.4.0-20240821 Build: b731c8e0                            *
+* MuleSoft, Inc.                                                     *
+* For more information go to                                         *
+* https://www.mulesoft.com/platform/soa/mule-esb-enterprise          *
+*                                                                    *
+* Server started: 12/23/26 6:38 PM                                   *
+* JDK: 11.0.33.1 (mixed mode)                                        *
+* JDK properties:                                                    *
+*  - java.vendor = Eclipse Adoptium                                  *
+*  - java.vm.name = OpenJDK 64-Bit Server VM                         *
+* - java.home = C:\Program Files\Eclipse                             *
+* Adoptium\jdk-11.0.33.10001-hotspot                                 *
+* OS: Windows 11 -  (10.0, amd64)                                    *
+* Wrapper PID: 11712                                                 *
+* Java PID: 45204                                                    *
+* Host: DESKTOP-5H8KR8G (198.18.0.116)                               *
+* Mule services:                                                     *
+*  - api-gateway-contract-service-1.2.0                              *
+*  - api-gateway-events-collector-service-1.1.1                      *
+*  - mule-service-http-ee-1.7.19                                     *
+*  - mule-service-oauth-ee-1.1.5                                     *
+*  - mule-service-scheduler-1.4.4                                    *
+*  - mule-service-soap-1.4.12                                        *
+*  - mule-service-weave-ee-2.4.0-20240819                            *
+* Applied artifact patches:                                          *
+*  - AGW-4162-1.1.1-1.0.jar                                          *
+*  - AGW-4162-1.1.2-1.0.jar                                          *
+*  - APIKIT-2576-1.3.7-1.3.9-2.0.jar                                 *
+*  - APIKIT-2612-1.0.0-1.0.2-1.1.0-1.0.jar                           *
+*  - APIKIT-2612-1.1.1-1.0.jar                                       *
+*  - APIKIT-2612-1.1.11-1.0.jar                                      *
+*  - APIKIT-2612-1.1.12-1.2.0-1.2.2-1.0.jar                          *
+*  - APIKIT-2612-1.1.13-1.1.14-1.2.3-1.2.4-1.0.jar                   *
+*  - APIKIT-2612-1.1.15-1.1.16-1.0.jar                               *
+*  - APIKIT-2612-1.1.2-1.0.jar                                       *
+*  - APIKIT-2612-1.1.3-1.0.jar                                       *
+*  - APIKIT-2612-1.1.4-1.0.jar                                       *
+*  - APIKIT-2612-1.1.5-1.1.6-1.0.jar                                 *
+*  - APIKIT-2612-1.1.7-1.0.jar                                       *
+*  - APIKIT-2612-1.1.8-1.1.10-1.0.jar                                *
+*  - APIKIT-2612-1.2.5-1.3.1-1.3.4-1.0.jar                           *
+*  - APIKIT-2612-1.3.0-1.0.jar                                       *
+*  - APIKIT-2612-1.3.5-1.3.9-1.0.jar                                 *
+*  - APIKIT-2613-1.2.0-1.2.1-1.0.jar                                 *
+*  - APIKIT-2613-1.2.2-1.0.jar                                       *
+*  - APIKIT-2613-1.2.3-1.2.4-1.3.0-1.0.jar                           *
+*  - APIKIT-2613-1.2.5-1.3.1-1.3.4-1.0.jar                           *
+*  - APIKIT-2613-1.3.5-1.3.6-1.0.jar                                 *
+*  - APIKIT-2613-1.3.7-1.3.8-1.0.jar                                 *
+*  - APIKIT-2613-1.3.9-1.0.jar                                       *
+*  - APIKIT-2989-1.1.16-1.0.jar                                      *
+*  - APIKIT-2989-1.2.5-1.0.jar                                       *
+*  - APIKIT-2989-1.3.16-1.3.19-1.0.jar                               *
+*  - APIKIT-2989-1.4.0-1.4.2-1.0.jar                                 *
+*  - APIKIT-2989-1.5.1-1.5.3-1.0.jar                                 *
+*  - EE-7996-1.1.1-1.1.jar                                           *
+*  - EE-7996-1.1.2-1.2.jar                                           *
+*  - EE-7996-1.2.2-1.2.1-1.2.0-1.1.jar                               *
+*  - MULE-17706-1.1.1-1.1.2-1.0.jar                                  *
+*  - MULE-17706-1.2.0-1.0.jar                                        *
+*  - MULE-17706-1.2.1-1.2.2-1.0.jar                                  *
+*  - MULE-17706-1.2.3-1.0.jar                                        *
+*  - MULE-17706-1.3.0-1.3.1-1.0.jar                                  *
+*  - MULE-17706-1.3.2-1.3.3-1.0.jar                                  *
+*  - MULE-17706-1.3.4-1.0.jar                                        *
+*  - MULE-17706-1.4.0-1.0.jar                                        *
+*  - MULE-17706-1.4.1-1.4.3-1.0.jar                                  *
+*  - MULE-17706-1.5.0-1.5.6-1.0.jar                                  *
+*  - MULE-17706-1.5.10-1.5.11-1.0.jar                                *
+*  - MULE-17706-1.5.7-1.5.9-1.0.jar                                  *
+*  - MULE-18457-MULE-19564-1.1.1-1.0.jar                             *
+*  - MULE-18457-MULE-19564-1.2.0-1.2.1-1.0.jar                       *
+*  - MULE-18457-MULE-19564-1.3.0-1.0.jar                             *
+*  - MULE-18457-MULE-19564-1.3.1-1.0.jar                             *
+*  - MULE-18457-MULE-19564-1.3.2-1.0.jar                             *
+*  - MULE-18457-MULE-19564-1.3.3-1.0.jar                             *
+*  - MULE-18900-19139-1.4.0-1.4.1-1.4.2-1.0.jar                      *
+*  - MULE-19564-1.3.4-1.0.jar                                        *
+*  - MULE-19564-1.3.5-1.0.jar                                        *
+*  - MULE-19564-1.3.6-1.0.jar                                        *
+*  - SE-12551-1.0.0-1.0.1-1.0.jar                                    *
+*  - SE-12551-1.1.0-1.1.15-2.0.jar                                   *
+*  - SE-12551-1.2.0-1.3.0-1.0.jar                                    *
+*  - SE-12551-1.3.1-1.3.4-1.0.jar                                    *
+*  - SE-12562-1.0.0-1.5.5-1.0.jar                                    *
+*  - SE-17198-1.0.jar                                                *
+* Mule system properties:                                            *
+*  - mule.metadata.cache.expirationInterval.millis = 5000            *
+* - mule.base =                                                      *
+* C:\MuleSoft\mule-enterprise-standalone-4.4.0-20240821              *
+*  - mule.env = uat1                                                 *
+* - mule.home =                                                      *
+* C:\MuleSoft\mule-enterprise-standalone-4.4.0-20240821              *
+*  - mule.disableGlobalErrorHandlerImprovements = true               *
+*  - mule.metadata.cache.entryTtl.minutes = 10                       *
+**********************************************************************
+
+**********************************************************************
+* Cluster configuration                                              *
+*                                                                    *
+* Cluster mode disabled                                              *
+**********************************************************************
+
+**********************************************************************
+* Started DefaultSchedulerService                                    *
+*                                                                    *
+* Resolved configuration values:                                     *
+*                                                                    *
+* Pooling strategy:       UBER                                       *
+* gracefulShutdownTimeout:       15000 ms                            *
+* uber.threadPool.maxSize:         188                               *
+* uber.threadPool.threadKeepAlive: 30000 ms                          *
+*                                                                    *
+* These can be modified by editing 'conf/scheduler-pools.conf'       *
+**********************************************************************
+
+**********************************************************************
+* Started domain 'default'                                           *
+**********************************************************************
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++ New app 'e-sl-adapter-api'                                                   +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++ Initializing app 'e-sl-adapter-api'                                          +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++ Disposing application 'e-sl-adapter-api'                                     +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++ Failed to deploy artifact 'e-sl-adapter-api',                                +
++ org.mule.runtime.deployment.model.api.DeploymentInitException:               +
++ PropertyNotFoundException: Couldn't find configuration property value for    +
++ key ${mule.key} from properties provider environment properties provider -   +
++ within resolver Deployment properties trying to process key mule.key -       +
++ within resolver global-properties configuration attributes trying to         +
++ process key mule.key - within resolver environment properties provider       +
++ trying to process key mule.key                                               +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ERROR 2026-12-23 18:38:17,860 [WrapperListener_start_runner] [processor: ; event: ] org.mule.runtime.module.deployment.internal.DefaultArchiveDeployer: Failed to deploy artifact [e-sl-adapter-api]
+org.mule.runtime.deployment.model.api.DeploymentException: Failed to deploy artifact [e-sl-adapter-api]
+Caused by: org.mule.runtime.api.exception.MuleRuntimeException: org.mule.runtime.deployment.model.api.DeploymentInitException: PropertyNotFoundException: Couldn't find configuration property value for key ${mule.key} from properties provider environment properties provider - within resolver Deployment properties trying to process key mule.key - within resolver global-properties configuration attributes trying to process key mule.key - within resolver environment properties provider trying to process key mule.key
+Caused by: org.mule.runtime.deployment.model.api.DeploymentInitException: PropertyNotFoundException: Couldn't find configuration property value for key ${mule.key} from properties provider environment properties provider - within resolver Deployment properties trying to process key mule.key - within resolver global-properties configuration attributes trying to process key mule.key - within resolver environment properties provider trying to process key mule.key
+Caused by: org.mule.runtime.core.api.config.ConfigurationException: Couldn't find configuration property value for key ${mule.key} from properties provider environment properties provider - within resolver Deployment properties trying to process key mule.key - within resolver global-properties configuration attributes trying to process key mule.key - within resolver environment properties provider trying to process key mule.key
+Caused by: org.mule.runtime.config.internal.dsl.model.config.PropertyNotFoundException: Couldn't find configuration property value for key ${mule.key} from properties provider environment properties provider - within resolver Deployment properties trying to process key mule.key - within resolver global-properties configuration attributes trying to process key mule.key - within resolver environment properties provider trying to process key mule.key
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++ Mule is up and kicking (every 5000ms)                                        +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+**********************************************************************
+*              - - + DOMAIN + - -               * - - + STATUS + - - *
+**********************************************************************
+* default                                       * DEPLOYED           *
+**********************************************************************
+
+*******************************************************************************************************
+*            - - + APPLICATION + - -            *       - - + DOMAIN + - -       * - - + STATUS + - - *
+*******************************************************************************************************
+* e-sl-adapter-api                              * default                        * FAILED             *
+**********************************
+---
+exit_code: 4294967295
+elapsed_ms: 42206
+ended_at: 2026-12-23T23:38:50.107Z
+---

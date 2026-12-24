@@ -1,0 +1,14 @@
+Dry-run curl, 23-Dec-2026 18:38 local time.
+Application e-sl-adapter-api failed to deploy, so none of the five listeners bound.
+
+port 9083 not listening
+port 9092 not listening
+port 9081 not listening
+port 8061 not listening
+port 8062 not listening
+
+https://127.0.0.1:9083/CustomerOrder -> curl: (7) Failed to connect to 127.0.0.1:9083 after 0 ms: Could not connect to server  HTTP_CODE:000
+https://127.0.0.1:9092/CustomerOrderStatus -> curl: (7) Failed to connect to 127.0.0.1:9092 after 0 ms: Could not connect to server  HTTP_CODE:000
+https://127.0.0.1:9081/publishCustomerOrder -> curl: (7) Failed to connect to 127.0.0.1:9081 after 0 ms: Could not connect to server  HTTP_CODE:000
+http://127.0.0.1:8061/SLCustomerOrder -> curl: (7) Failed to connect to 127.0.0.1:8061 after 0 ms: Could not connect to server  HTTP_CODE:000
+http://127.0.0.1:8062/SLCustomerOrderStatus -> curl: (7) Failed to connect to 127.0.0.1:8062 after 0 ms: Could not connect to server  HTTP_CODE:000
